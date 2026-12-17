@@ -1,0 +1,42 @@
+[
+ {
+  "label": "Chatbot",
+  "cat": "ai"
+ },
+ {
+  "label": "Weather app",
+  "cat": "weather"
+ },
+ {
+  "label": "Movie app",
+  "cat": "movies"
+ },
+ {
+  "label": "Crypto or money tracker",
+  "cat": "finance"
+ },
+ {
+  "label": "Maps or location",
+  "cat": "maps"
+ },
+ {
+  "label": "News feed",
+  "cat": "news"
+ },
+ {
+  "label": "Study app",
+  "cat": "education"
+ },
+ {
+  "label": "Practice project",
+  "cat": "devtools"
+ },
+ {
+  "label": "Photo or gallery app",
+  "cat": "media"
+ },
+ {
+  "label": "Food or fitness app",
+  "cat": "health"
+ }
+]

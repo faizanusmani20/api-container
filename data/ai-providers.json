@@ -1,0 +1,11 @@
+[
+  { "name": "Groq",               "baseUrl": "https://api.groq.com/openai/v1",                          "model": "FILL_IN_model_name_from_provider_docs", "keyEnv": "GROQ_API_KEY" },
+  { "name": "Cerebras Inference", "baseUrl": "https://api.cerebras.ai/v1",                              "model": "FILL_IN_model_name_from_provider_docs", "keyEnv": "CEREBRAS_API_KEY" },
+  { "name": "SambaNova Cloud",    "baseUrl": "https://api.sambanova.ai/v1",                             "model": "FILL_IN_model_name_from_provider_docs", "keyEnv": "SAMBANOVA_API_KEY" },
+  { "name": "OpenRouter",         "baseUrl": "https://openrouter.ai/api/v1",                            "model": "FILL_IN_a_model_ending_in_:free",       "keyEnv": "OPENROUTER_API_KEY" },
+  { "name": "Mistral",            "baseUrl": "https://api.mistral.ai/v1",                               "model": "FILL_IN_model_name_from_provider_docs", "keyEnv": "MISTRAL_API_KEY" },
+  { "name": "NVIDIA NIM",         "baseUrl": "https://integrate.api.nvidia.com/v1",                     "model": "FILL_IN_model_name_from_provider_docs", "keyEnv": "NVIDIA_API_KEY" },
+  { "name": "Google Gemini",      "baseUrl": "https://generativelanguage.googleapis.com/v1beta/openai", "model": "FILL_IN_model_name_from_provider_docs", "keyEnv": "GEMINI_API_KEY" },
+  { "name": "SandBase",           "baseUrl": "https://api.sandbase.ai/v1",                              "model": "deepseek/deepseek-v4.1-flash:free",     "keyEnv": "SANDBASE_API_KEY" },
+  { "name": "DeepSeek",           "baseUrl": "https://api.deepseek.com",                                "model": "FILL_IN_model_name_from_provider_docs", "keyEnv": "DEEPSEEK_API_KEY" }
+]

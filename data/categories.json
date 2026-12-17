@@ -1,0 +1,62 @@
+[
+ {
+  "slug": "ai",
+  "name": "AI",
+  "hue": 255
+ },
+ {
+  "slug": "weather",
+  "name": "Weather",
+  "hue": 200
+ },
+ {
+  "slug": "movies",
+  "name": "Movies and TV",
+  "hue": 340
+ },
+ {
+  "slug": "finance",
+  "name": "Finance",
+  "hue": 150
+ },
+ {
+  "slug": "maps",
+  "name": "Maps",
+  "hue": 25
+ },
+ {
+  "slug": "news",
+  "name": "News",
+  "hue": 45
+ },
+ {
+  "slug": "education",
+  "name": "Education",
+  "hue": 170
+ },
+ {
+  "slug": "games",
+  "name": "Games and fun",
+  "hue": 285
+ },
+ {
+  "slug": "devtools",
+  "name": "Developer tools",
+  "hue": 215
+ },
+ {
+  "slug": "opendata",
+  "name": "Open data",
+  "hue": 120
+ },
+ {
+  "slug": "media",
+  "name": "Images and media",
+  "hue": 5
+ },
+ {
+  "slug": "health",
+  "name": "Health, food and sports",
+  "hue": 75
+ }
+]

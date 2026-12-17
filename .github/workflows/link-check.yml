@@ -1,0 +1,24 @@
+name: Check links
+on:
+  schedule: [{ cron: "0 3 * * 1" }]      # every Monday
+  workflow_dispatch:
+permissions: { contents: write }
+concurrency: { group: data-branch, cancel-in-progress: false }
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with: { ref: data, path: out }
+      - uses: actions/setup-node@v4
+        with: { node-version: 20 }
+      - run: node scripts/check-links.mjs
+        env: { DATA_DIR: out }
+      - name: Publish results to the data branch
+        working-directory: out
+        run: |
+          git config user.name "benchmark-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add -A
+          git diff --cached --quiet || (git commit -m "links $(date -u +%FT%TZ)" && git pull --rebase origin data && git push origin HEAD:data)
