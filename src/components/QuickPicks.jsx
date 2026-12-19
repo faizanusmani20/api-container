@@ -25,8 +25,9 @@ export default function QuickPicks({ task }) {
 
   return (
     <aside className="picks" aria-live="polite" ref={ref}>
+      <div className="picks-kicker"><span className="dot" />Top picks</div>
       <h2>{t.label}</h2>
-      <div className="psub">Top picks, free and easy to start first</div>
+      <div className="psub">Free and easy to start first</div>
       {top.map((a) => {
         const pr = PRICE[a.p];
         return (

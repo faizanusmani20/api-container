@@ -17,7 +17,11 @@ export function FavoritesProvider({ children }) {
       return n;
     });
   }, []);
-  const value = useMemo(() => ({ ids, toggle, has: (id) => ids.has(id) }), [ids, toggle]);
+  const clear = useCallback(() => {
+    setIds(new Set());
+    try { window.localStorage.setItem(KEY, "[]"); } catch {}
+  }, []);
+  const value = useMemo(() => ({ ids, toggle, clear, has: (id) => ids.has(id) }), [ids, toggle, clear]);
   return <Ctx.Provider value={value}>{children}</Ctx.Provider>;
 }
 export const useFavorites = () => useContext(Ctx);
