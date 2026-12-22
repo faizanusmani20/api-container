@@ -11,14 +11,14 @@ const LIGHT = {
   point: 0x2563eb, pointOp: 0.32,
 };
 const DARK = {
-  wire: 0x93c5fd, wireOp: 0.26,
-  fill: 0x3b82f6, fillOp: 0.06,
-  innerOp: 0.22,
-  farOp: 0.14,
-  cageOp: 0.11,
-  ringOp: 0.2,
-  coreOp: 0.13,
-  point: 0x93c5fd, pointOp: 0.55,
+  wire: 0xaab8cc, wireOp: 0.16,
+  fill: 0x3b82f6, fillOp: 0.03,
+  innerOp: 0.13,
+  farOp: 0.09,
+  cageOp: 0.06,
+  ringOp: 0.11,
+  coreOp: 0.07,
+  point: 0xaab8cc, pointOp: 0.34,
 };
 
 function makeDotTexture(THREE) {
